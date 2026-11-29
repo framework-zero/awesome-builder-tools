@@ -65,6 +65,7 @@ The layer that actually runs your AI staff.
 | [Agent2Agent (A2A)](https://github.com/a2aproject/A2A) | Open protocol for communication between opaque agentic applications — useful once you have more than one agent-built company that needs to talk to another. | 24k+ |
 | [Temporal](https://github.com/temporalio/temporal) | Durable workflow execution — retries, timeouts, versioning for long-running processes. The reliability substrate underneath a lot of "agent doesn't drop the ball" claims. | 14k+ |
 | [Composio](https://github.com/ComposioHQ/composio) | Agent tooling platform — 250+ integrations for AI agents (GitHub, Slack, Notion, etc). | 15k+ |
+| [Agent Barn](https://github.com/aai-labs/agent-barn) | Open-source (Apache-2.0) control plane for AI agents. Teams talk to agents in Slack, Teams, Telegram, Discord or email; every conversation, tool call, log and cost is recorded. Self-hosted on your own Kubernetes with Helm. | 112 |
 
 > ⚠️ [AutoGen](https://github.com/microsoft/autogen) (59k★) is **maintenance-only since Oct 2025** — Microsoft merged it into the unified Microsoft Agent Framework. Do not start new projects on it, whatever its star count suggests.
 >
