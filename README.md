@@ -187,6 +187,7 @@ The list covers understanding customers and building the product, but nothing on
 |---------|-------------|-------|
 | [Mautic](https://github.com/mautic/mautic) | The deepest open-source marketing automation suite here — campaigns, lead scoring, visual drip workflows, landing pages. Community-governed since Acquia handed it back to the Mautic Association in 2024; heavier PHP/MySQL/Apache stack to run than the alternatives below. ⚠️ GitHub reports its license as `NOASSERTION` — verify terms before relying on it. | 10k+ |
 | [Listmonk](https://github.com/knadh/listmonk) | High-performance, self-hosted newsletter/mailing-list manager, single Go binary + Postgres. No CRM or visual workflow builder like Mautic — the pick if you mainly need to send campaigns and track opens/clicks with minimal infrastructure. AGPL-3.0. | 22k+ |
+| [Ecommerce Email Marketing Specialist](https://github.com/email-marketing-skills-hub/email-marketing-skills/tree/main/skills/ecommerce-email-marketing-specialist) | MIT-licensed agent skill for planning ecommerce email campaigns, subscriber segments, welcome and cart recovery flows, and pre-send checks. Not an email sender. | 38 |
 
 ### Social Media Automation
 
