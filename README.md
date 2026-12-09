@@ -65,6 +65,7 @@ The layer that actually runs your AI staff.
 | [Agent2Agent (A2A)](https://github.com/a2aproject/A2A) | Open protocol for communication between opaque agentic applications — useful once you have more than one agent-built company that needs to talk to another. | 24k+ |
 | [Temporal](https://github.com/temporalio/temporal) | Durable workflow execution — retries, timeouts, versioning for long-running processes. The reliability substrate underneath a lot of "agent doesn't drop the ball" claims. | 14k+ |
 | [Composio](https://github.com/ComposioHQ/composio) | Agent tooling platform — 250+ integrations for AI agents (GitHub, Slack, Notion, etc). | 15k+ |
+| [ProPR](https://github.com/integry/propr) | Self-hosted coding-agent orchestration for software teams: separate Docker containers and Git worktrees per parallel job, labeled GitHub issues as intake, and reviewable pull requests as output. GitHub only. Apache-2.0. | 52 |
 
 > ⚠️ [AutoGen](https://github.com/microsoft/autogen) (59k★) is **maintenance-only since Oct 2025** — Microsoft merged it into the unified Microsoft Agent Framework. Do not start new projects on it, whatever its star count suggests.
 >
